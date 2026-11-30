@@ -12,8 +12,8 @@ site_theme               : "default" # The available themes options are "default
 title_separator          : "-"
 name                     : "Abby Friedman: Communication Portfolio"
 description              : >
-I am a senior at Virginia Tech majoring in Communication, with a minor in Integrative Health and Wellness. The website highlights some of my key communicaton related coursework and experience.
-
+  I am a senior at Virginia Tech majoring in Communication, with a minor in Integrative Health and Wellness. 
+  The website highlights some of my key communicaton related coursework and experience.
 
 # ============================================================
 # EDIT THIS BLOCK — your web address, name, site title, bio, and contact info
