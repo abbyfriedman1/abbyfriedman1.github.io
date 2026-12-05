@@ -14,6 +14,7 @@ redirect_from:
 **Virginia Tech**, Blacksburg, VA
 
 B.A. in Communication, expected May 2027
+
 Minor: Integrative Health and Wellness
 
 ## Professional Experience
@@ -26,9 +27,8 @@ Minor: Integrative Health and Wellness
 ## Skills
 
 - Excel
-- HokieAI (disclosure-compliant use)
 - Github
-- Problem-solving
+- HokieAI
 
 ## Coursework Represented in This Portfolio
 
