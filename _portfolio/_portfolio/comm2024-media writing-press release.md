@@ -7,7 +7,7 @@ term: "Spring 2026"
 date: 2026-04-22
 ---
 
-**Slides:** [View presentation](https://github.com/abbyfriedman1/abbyfriedman1.github.io/blob/master/Intentio%20Algorithmi%20Presentation.pdf)
+**Press Release:** [View press release](https://github.com/abbyfriedman1/abbyfriedman1.github.io/blob/master/Media%20Writing%20Press%20Release.pdf)
 
 ---
 
