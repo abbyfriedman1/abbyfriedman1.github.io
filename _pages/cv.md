@@ -31,11 +31,11 @@ Minor: Integrative Health and Wellness
 
 ## Coursework Represented in This Portfolio
 
-- CMST 4714: The Human Communicator in an Era of AI (Senior, Fall 2026)
-- HNFE 2334: Intro to Integrative Health IHT Presentation (Senior, Fall 2026)
-- CMST 3214: Professional Communication Business Technology Presentation (Senior, Fall 2026)
-- COMM 2024: Media Writing Q&A Story (Junior, Spring 2026)
-- CMST 2034: Visual Media Internship Flyer Assignment (Sophomore, Summer 2025)
+- CMST 4714: The Human Communicator in an Era of AI- Portfolio Website (Senior, Fall 2026)
+- CMST 4714: The Human Communicator in an Era of AI- Intentio Algorithmi Presentation (Senior, Fall 2026)
+- CMST 4714: The Human Communicator in an Era of AI- Landscape Analysis Memo (Senior, Fall 2026)
+- COMM 2024: Media Writing- Press Release (Junior, Spring 2026)
+- CMST 2034: Visual Media- Flyer Assignment (Sophomore, Summer 2025)
 
 ## Additional Relevant Coursework
 
