@@ -13,7 +13,7 @@ date: 2026-12-04
 **Audience:** Potential Employers
 
 ---
-This website highlights notable coursework and projects throughout my time as a Communication student at Virginia Tech.
+This website highlights notable coursework and projects throughout my time as a Communication student at Virginia Tech:
 https://abbyfriedman1.github.io/
 
 ---
