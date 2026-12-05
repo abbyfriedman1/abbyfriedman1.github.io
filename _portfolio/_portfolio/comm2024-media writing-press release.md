@@ -1,8 +1,8 @@
 ---
-title: "Your Title Here"
-excerpt: "One sentence describing the work, 160 characters or fewer."
+title: "Press Release"
+excerpt: "A press release interviewing an expert in the home building industry "
 collection: portfolio
-course: "CMST 0000: Full Course Name"
-term: "Spring 2025"
-date: 2025-03-14
+course: "COMM 2024: Media Writing"
+term: "Spring 2026"
+date: 2026-04-22
 ---
