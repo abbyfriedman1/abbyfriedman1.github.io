@@ -8,12 +8,13 @@ date: 2026-12-04
 ---
 
 **Assignment:** Primer Website- Professional Portfolio
-![Website screenshot](https://github.com/user-attachments/assets/364dc2e8-9196-484f-84e2-9e6cbcafca2a)
+<a href="https://abbyfriedman1.github.io/" target="_blank" rel="noopener"><img src="https://github.com/user-attachments/assets/364dc2e8-9196-484f-84e2-9e6cbcafca2a" alt="Website screenshot"></a>
 **Submitted:** December 4, 2026
 **Audience:** Potential Employers
 
 ---
 This website highlights notable coursework and projects throughout my time as a Communication student at Virginia Tech:
-<a href="https://abbyfriedman1.github.io/" target="_blank" rel="noopener">https://abbyfriedman1.github.io/</a>
+
+<a href="https://abbyfriedman1.github.io/" target="_blank" rel="noopener"><strong>View the live website</strong></a>
 
 ---
