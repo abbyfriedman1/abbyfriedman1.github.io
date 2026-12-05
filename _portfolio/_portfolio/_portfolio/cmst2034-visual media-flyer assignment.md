@@ -15,6 +15,4 @@ date: 2025-06-15
 ---
 This flyer was a creative assignment for visual media. It allowed me to get more experience using Canva, and creating digital media.
 
-<a href="https://abbyfriedman1.github.io/" target="_blank" rel="noopener"><strong>View website</strong></a>
-
 ---
