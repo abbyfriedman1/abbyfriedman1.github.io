@@ -13,6 +13,7 @@ date: 2026-11-04
 <!-- ============================================================ -->
 
 **Assignment:** AI Analysis Memo 3 — Broken Artifact Diagnosis
+![Website screenshot](https://github.com/user-attachments/assets/364dc2e8-9196-484f-84e2-9e6cbcafca2a)
 **Submitted:** November 4, 2026
 **Audience:** Communications Director, regional transit authority
 
