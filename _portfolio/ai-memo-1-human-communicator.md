@@ -4,7 +4,7 @@ excerpt: "A landscape analysis memo laying out AI tools for an incoming first-ye
 collection: portfolio
 course: "CMST 4714: The Human Communicator in an Era of AI"
 term: "Fall 2026"
-date: 2026-09-02
+date: 2026-09-04
 ---
 
 **Assignment:** AI Analysis Memo 1 — Landscape Analysis
