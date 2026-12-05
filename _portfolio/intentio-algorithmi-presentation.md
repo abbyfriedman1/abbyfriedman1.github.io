@@ -13,9 +13,6 @@ date: 2026-11-02
 **Presented:** November 2, 2026
 
 
-**Format:** Presentation
-
-
 **Slides:** [View presentation](https://github.com/abbyfriedman1/abbyfriedman1.github.io/blob/master/Intentio%20Algorithmi%20Presentation.pdf)
 
 ---
