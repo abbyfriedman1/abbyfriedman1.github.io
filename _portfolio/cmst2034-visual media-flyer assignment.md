@@ -10,7 +10,6 @@ date: 2025-06-15
 **Assignment:** Visual Media- Flyer Assignment
 
 **Submitted:** June 15, 2025
-
 <img src="/images/internship-flyer.png" alt="VT SCOM Internship Info Night flyer">
 
 ---
