@@ -1,6 +1,6 @@
 ---
 title: "Intentio Algorithmi Presentation: Sports Illustrated Case"
-excerpt: "A presentation applying the four-intention framework to a real-life situation."
+excerpt: "A presentation applying the four-intention framework to a real-life situation"
 collection: portfolio
 course: "CMST 4714: The Human Communicator in an Era of AI"
 term: "Fall 2026"
