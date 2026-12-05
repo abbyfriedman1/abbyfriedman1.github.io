@@ -32,6 +32,6 @@ Professional Recommendation: Companies should implement more regulations around 
 
 ---
 
-**Reflection** *(added for portfolio)*
+**Reflection**
 
 This presentation further increased my understanding of this theory by applying it to a real situation, helping to expand my knowledge of the concepts discussed.
