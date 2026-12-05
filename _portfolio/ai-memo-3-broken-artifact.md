@@ -20,4 +20,9 @@ This website highlights notable coursework and projects throughout my time as a 
 
 <a href="https://abbyfriedman1.github.io/" target="_blank" rel="noopener"><strong>View website</strong></a>
 
+**Reflection**
+
+
+Building this website has helped me learn how to use GitHub, as well as improve my skills with AI with the Copilot feature. I have also expanded my knowledge with code.
+
 ---
