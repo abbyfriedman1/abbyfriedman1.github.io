@@ -14,7 +14,7 @@ through my current capstone-style course CMST 4714: The Human Communicator in an
 It exists to answer a question that I ran into as a student curious about algorithm strategies:
 what does a human communicator bring in an era of AI?
 
-My simple answer, after several years of coursework and real-world experience, as well as
+My answer, after several years of coursework and real-world experience, as well as
 learning more in depth about communication theory through CMST 4714: a human communicator
 does more than just transfer information. They produce meaning in a way that goes beyond the
 basic message, creating a particular context, for an intended audience, aware that it will be
