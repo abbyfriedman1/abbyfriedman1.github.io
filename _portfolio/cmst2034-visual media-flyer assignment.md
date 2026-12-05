@@ -13,6 +13,9 @@ date: 2025-06-15
 <img src="/images/internship-flyer.png" alt="VT SCOM Internship Info Night flyer">
 
 ---
+
+**Summary**
+
 This flyer was a creative assignment for visual media. It allowed me to get more experience using Canva, and creating digital media.
 
 ---
