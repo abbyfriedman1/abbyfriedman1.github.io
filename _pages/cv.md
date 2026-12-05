@@ -12,6 +12,7 @@ redirect_from:
 ## Education
 
 **Virginia Tech**, Blacksburg, VA
+
 B.A. in Communication, expected May 2027
 Minor: Integrative Health and Wellness
 
