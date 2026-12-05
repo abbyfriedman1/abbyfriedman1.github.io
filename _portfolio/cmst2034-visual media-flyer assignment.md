@@ -16,6 +16,7 @@ date: 2025-06-15
 
 **Summary**
 
+
 This flyer was a creative assignment for visual media. It allowed me to get more experience using Canva, and creating digital media.
 
 ---
