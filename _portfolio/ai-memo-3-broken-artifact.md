@@ -1,5 +1,5 @@
 ---
-title: "Primer Website"
+title: "Portfolio Website"
 excerpt: "Professional Portfolio"
 collection: portfolio
 course: "CMST 4714: The Human Communicator in an Era of AI"
