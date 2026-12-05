@@ -10,7 +10,7 @@ date: 2026-11-02
 **Assignment:** *Intentio Algorithmi* Framework Presentation
 **Presented:** November 2, 2026
 **Format:** Presentation
-**Slides:** [View presentation](https://robinhokie.github.io/cmst4714-portfolio/slides/intentio-presentation.html)
+**Slides:** [View presentation](https://github.com/abbyfriedman1/abbyfriedman1.github.io/blob/master/Intentio%20Algorithmi%20Presentation.pdf)
 
 ---
 
