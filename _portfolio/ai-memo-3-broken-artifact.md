@@ -15,6 +15,6 @@ date: 2026-12-04
 ---
 This website highlights notable coursework and projects throughout my time as a Communication student at Virginia Tech:
 
-<a href="https://abbyfriedman1.github.io/" target="_blank" rel="noopener"><strong>View the live website</strong></a>
+<a href="https://abbyfriedman1.github.io/" target="_blank" rel="noopener"><strong>View website</strong></a>
 
 ---
