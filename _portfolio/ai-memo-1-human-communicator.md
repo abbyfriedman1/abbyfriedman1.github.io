@@ -8,14 +8,19 @@ date: 2026-09-04
 ---
 
 **Assignment:** AI Analysis Memo 1 — Landscape Analysis
+
 **Submitted:** September 2, 2026
+
 **Audience:** Incoming first-year Communication student at Virginia Tech
 
 ---
 
 **TO:** Incoming Communication student
+
 **FROM:** Abby Friedman
+
 **DATE:** September 2, 2026
+
 **RE:** AI Communication Landscape
 
 **Sample**
